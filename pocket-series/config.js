@@ -5,6 +5,6 @@ export const CONFIG={
  heroDescription:"A home for Pokémon TCG Pocket players. Find tournaments, build your reputation, share decks and compete with the community.",
  discordInvite:"https://discord.gg/REPLACE_ME",
  supabaseUrl:"https://YOUR-PROJECT.supabase.co",
- supabaseAnonKey:"YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY",
+ supabaseAnonKey:"sb_publishable__VE-dg02s_9irqoIGVMSpw_LnLqYmJI",
  enableBackend:false
 };
