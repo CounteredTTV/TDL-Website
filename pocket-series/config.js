@@ -1,0 +1,10 @@
+// EDIT THIS FILE FIRST. The anon key is public by design; NEVER add service_role or OAuth secrets here.
+export const CONFIG={
+ siteName:"Pocket Series",
+ announcement:"POCKET SERIES COMMUNITY • SEASON 01 • FIND YOUR NEXT MATCH",
+ heroDescription:"A home for Pokémon TCG Pocket players. Find tournaments, build your reputation, share decks and compete with the community.",
+ discordInvite:"https://discord.gg/REPLACE_ME",
+ supabaseUrl:"https://YOUR-PROJECT.supabase.co",
+ supabaseAnonKey:"YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY",
+ enableBackend:false
+};
